@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-30T07:40:00-08:00",
+  "updatedLabel": "Monday, November 30, 2026 · 7:40 AM PT",
+  "headline": "Rates Hold Near Lows as Yields Rise Before Jobs Week",
+  "tileReason": "The daily 30-year average rose to 7.29% Friday from 7.26%, a smaller rise than the 10-year Treasury's jump to 4.94%, and this week's jobs data could set the tone before the Dec 9 Fed decision.",
+  "direction": "flat",
+  "takeaway": "Mortgage rates start the week just above their two-week low. Mortgage News Daily's 30-year average rose to 7.29% on Friday from 7.26% on Wednesday, and today's reading isn't out yet this morning. Freddie Mac's weekly survey stands at 7.21%, and other surveys range from about 7.13% to 7.20%.\n\nBonds sold off on Friday as stocks surged. The 10-year Treasury yield, which mortgage rates tend to follow, closed Friday at 4.94%, up about 0.09% from Wednesday, as the S&P 500 jumped 1.6% to cap its best week since April 2025 on a rebound in chip and AI shares. When investors pile back into stocks, they sell some of the bonds they bought for safety, and bond yields rise.\n\nLenders passed along only part of that rise. Friday's bond-market session was short and thin after Thanksgiving, and mortgage rates rose just 0.03% even though the 10-year climbed about three times as much. If yields stay at these levels, some of that gap could still show up on lenders' rate sheets.\n\nThis morning is calmer. The 10-year was near 4.92% early Monday by one count (another put it near 4.95%), stock futures pointed higher again, and Brent crude was up a bit under 1% near $96 a barrel after U.S. forces struck an Iranian boat that was trying to lay sea mines in the Strait of Hormuz. Higher oil prices can feed inflation, which tends to push rates up.\n\nA Fed hike on Dec 9 is still treated as close to a done deal. Futures markets, where traders bet on the Fed's next move, put the odds of a quarter-point increase at about 95% to 99% in readings from Friday, and one report this morning called it fully priced in; odds of another hike by late January are near 70%. These are market expectations, not a Fed forecast, and Fed officials are now in their quiet period before the meeting.\n\nLenders still have a cushion. The Optimal Blue conforming index, which tracks rates on loans borrowers actually locked, sat about 2.19% above the 10-year Treasury on Nov 17, the latest day recorded, compared with a long-run average of about 1.76%. That extra room is part of why lenders have been able to hold rates steadier than bonds.\n\nThis week's job data is the big test. Factory activity and job openings come Tuesday, private payrolls Wednesday, and the November jobs report Friday, when economists expect about 90,000 new jobs and a 4.1% unemployment rate. A weak report could pull rates down; a strong one would add to the case for more Fed hikes.",
+  "rates": {
+    "daily": {
+      "label": "30-yr fixed, daily index",
+      "value": 7.29,
+      "prior": 7.26,
+      "priorLabel": "Nov 25",
+      "source": "Mortgage News Daily",
+      "asOf": "2026-11-27",
+      "note": "Latest close (Fri, Nov 27): 7.29%, up 0.03% from Wednesday after a short post-Thanksgiving session. Today's reading isn't out yet this morning."
+    },
+    "weekly": {
+      "label": "30-yr fixed, Freddie Mac weekly",
+      "value": 7.21,
+      "prior": 7.28,
+      "priorLabel": "Nov 19",
+      "source": "Freddie Mac PMMS",
+      "asOf": "2026-11-25",
+      "note": "Released Wednesday, Nov 25, a day early for Thanksgiving: down 0.07%. The 15-year average fell to 6.54% from 6.66%. A year ago the 30-year was 6.23%."
+    },
+    "tenYear": {
+      "label": "10-yr Treasury yield",
+      "value": 4.92,
+      "prior": 4.94,
+      "priorLabel": "Nov 27",
+      "source": "Trading Economics (about 4.92% Monday morning, Nov 30; a separate Trading Economics item put it near 4.95%); U.S. Treasury par yields via MortgageDaily and The Daily Economic Briefing (4.94% Friday, Nov 27 close)",
+      "asOf": "2026-11-30",
+      "note": "Early Monday: about 4.92% (another reading near 4.95%), roughly flat with Friday's 4.94% close. Friday's close was up about 0.09% from Wednesday's 4.85%."
+    },
+    "mba": {
+      "label": "MBA contract rate",
+      "value": 7.38,
+      "prior": 7.35,
+      "priorLabel": "wk of Nov 13",
+      "source": "Mortgage Bankers Association (via Newsquawk and U.S. Real Estate Investor, Nov 25)",
+      "asOf": "2026-11-20"
+    }
+  },
+  "trend": {
+    "title": "30-year fixed, Freddie Mac weekly average",
+    "source": "Freddie Mac PMMS; Sep 10 value from a single secondary source (BridgePoint REA)",
+    "points": [
+      {
+        "date": "2026-09-10",
+        "value": 6.76
+      },
+      {
+        "date": "2026-09-17",
+        "value": 6.95
+      },
+      {
+        "date": "2026-09-24",
+        "value": 7.03
+      },
+      {
+        "date": "2026-10-01",
+        "value": 7.28
+      },
+      {
+        "date": "2026-10-08",
+        "value": 7.4
+      },
+      {
+        "date": "2026-10-15",
+        "value": 7.4
+      },
+      {
+        "date": "2026-10-22",
+        "value": 7.32
+      },
+      {
+        "date": "2026-10-29",
+        "value": 7.24
+      },
+      {
+        "date": "2026-11-05",
+        "value": 7.18
+      },
+      {
+        "date": "2026-11-12",
+        "value": 7.11
+      },
+      {
+        "date": "2026-11-19",
+        "value": 7.28
+      },
+      {
+        "date": "2026-11-25",
+        "value": 7.21
+      }
+    ],
+    "events": [
+      {
+        "date": "2026-09-17",
+        "label": "Fed hikes (Sep 16)"
+      },
+      {
+        "date": "2026-10-29",
+        "label": "Fed holds (Oct 28)"
+      }
+    ]
+  },
+  "tenYearDaily": {
+    "title": "10-year Treasury yield, daily close",
+    "source": "Federal Reserve H.15 via FRED DGS10 (Nov 19-23); Nov 24-27 closes from U.S. Treasury par yields (via MortgageDaily and The Daily Economic Briefing); Nov 30 early-morning reading via Trading Economics. Markets closed Nov 26 for Thanksgiving.",
+    "points": [
+      {
+        "date": "2026-11-19",
+        "value": 5.04
+      },
+      {
+        "date": "2026-11-20",
+        "value": 4.92
+      },
+      {
+        "date": "2026-11-23",
+        "value": 4.92
+      },
+      {
+        "date": "2026-11-24",
+        "value": 4.91
+      },
+      {
+        "date": "2026-11-25",
+        "value": 4.85
+      },
+      {
+        "date": "2026-11-27",
+        "value": 4.94
+      },
+      {
+        "date": "2026-11-30",
+        "value": 4.92,
+        "intraday": true
+      }
+    ]
+  },
+  "surveys": {
+    "title": "Today's 30-year rate depends on who you ask",
+    "note": "Each survey measures something different (lender quotes, locked loans, or applications), so they never match exactly.",
+    "items": [
+      {
+        "source": "Mortgage Research Ctr",
+        "value": 7.13,
+        "asOf": "Nov 30"
+      },
+      {
+        "source": "Optimal Blue",
+        "value": 7.14,
+        "asOf": "Nov 24"
+      },
+      {
+        "source": "Zillow (via Yahoo Finance)",
+        "value": 7.18,
+        "asOf": "Nov 24"
+      },
+      {
+        "source": "Zillow APR (via NerdWallet)",
+        "value": 7.2,
+        "asOf": "Nov 30"
+      },
+      {
+        "source": "Freddie Mac",
+        "value": 7.21,
+        "asOf": "Nov 25"
+      },
+      {
+        "source": "Mortgage News Daily",
+        "value": 7.29,
+        "asOf": "Nov 27"
+      },
+      {
+        "source": "MBA",
+        "value": 7.38,
+        "asOf": "wk of Nov 20"
+      }
+    ]
+  },
+  "cpi": {
+    "title": "October inflation vs. forecast (monthly change)",
+    "items": [
+      {
+        "label": "Headline CPI",
+        "forecast": 0.3,
+        "actual": 0.4
+      },
+      {
+        "label": "Core CPI",
+        "forecast": 0.2,
+        "actual": 0.3
+      }
+    ],
+    "source": "BLS CPI release, Nov 10; forecasts via Yahoo Finance and CoinDesk, Nov 10. No yearly rate this month because October 2025 data were never collected."
+  },
+  "fedOdds": {
+    "title": "Odds of a Fed hike on Dec 9",
+    "before": 96,
+    "beforeLabel": "Mon morning, Nov 23 (CME FedWatch via CNBC, about 96%)",
+    "afterLow": 95,
+    "afterHigh": 99,
+    "afterLabel": "Fri, Nov 27 readings; described as fully priced Mon morning, Nov 30",
+    "source": "CME FedWatch via Charles Schwab (99.2% quarter-point hike, Fri Nov 27 before the open); CME FedWatch via MarketIntelLabs (Nov 27, 3:45 AM CT: 98.9% hike, 1.1% hold); Central Bank Watch fed funds futures model (updated Nov 27: 94.6% hike, 5.4% hold; 69.5% chance of a move on Jan 27); Trading Economics (Mon Nov 30: quarter-point December hike fully priced)",
+    "note": "These are the odds of a quarter-point hike. CME-based readings from Friday were near 99%; a separate futures-based model showed about 95%, with the rest on no change. A half-point hike is priced at about zero. Odds of another hike by late January are near 70%.",
+    "outcomes": [
+      {
+        "label": "Hike 0.25% to 4.00%-4.25%",
+        "pct": 99
+      },
+      {
+        "label": "Hold at 3.75%-4.00%",
+        "pct": 1
+      }
+    ],
+    "outcomesAsOf": "Fri, Nov 27, 1:45 AM PT (MarketIntelLabs; Schwab reported 99.2% just before 6:30 AM PT)",
+    "weekAgo": 96,
+    "weekAgoLabel": "Mon morning, Nov 23 PT (CME FedWatch via CNBC)",
+    "projection": {
+      "text": "about 4.1% by end of 2026",
+      "asOf": "Sep 16 projections"
+    },
+    "watch": "Tuesday's factory survey and job openings, Wednesday's private payrolls and especially Friday's jobs report could shift the odds before the Dec 9 decision."
+  },
+  "drivers": [
+    {
+      "title": "Stock rally pulls money out of bonds",
+      "effect": "up",
+      "weight": 2,
+      "text": "The S&P 500 jumped 1.6% Friday to cap its best week since April 2025 as chip and AI shares rebounded. Investors sold some of the safe-haven Treasuries they had bought, and the 10-year yield closed at 4.94%, up about 0.09% from Wednesday."
+    },
+    {
+      "title": "December Fed hike treated as a near-certainty",
+      "effect": "up",
+      "weight": 2,
+      "text": "Futures odds of a quarter-point hike on Dec 9 are about 95% to 99%, with odds near 70% of another hike by late January. When investors expect the Fed to keep raising its short-term rate, longer-term rates have a hard time falling far."
+    },
+    {
+      "title": "Oil edges up on Strait of Hormuz tension",
+      "effect": "up",
+      "weight": 1,
+      "text": "Brent crude rose a bit under 1% this morning, near $96, after U.S. forces struck an Iranian boat trying to lay sea mines in the Strait of Hormuz. Higher energy costs can feed inflation, which tends to push rates up."
+    },
+    {
+      "title": "Lenders held back on Friday's bond selloff",
+      "effect": "down",
+      "weight": 1,
+      "text": "The daily 30-year average rose only 0.03% Friday while the 10-year jumped about 0.09%, in a thin holiday session. Rates are still close to their two-week low as the week begins."
+    },
+    {
+      "title": "Mortgage rates still far above Treasuries",
+      "effect": "down",
+      "weight": 1,
+      "text": "The Optimal Blue conforming index sat about 2.19% above the 10-year Treasury yield on Nov 17, the latest day recorded, compared with a long-run average of about 1.76%. That wide gap gives lenders room to absorb some bond weakness or pass along rallies."
+    }
+  ],
+  "outlook": {
+    "horizonLabel": "Next 30 days (through Dec 30)",
+    "base": 7.29,
+    "baseSource": "Mortgage News Daily, Nov 27 close (latest reading; today's reading not yet out)",
+    "flatBand": 0.125,
+    "up": 36,
+    "flat": 35,
+    "down": 29,
+    "confidence": "Low to moderate",
+    "basis": "The odds are close to even, tilted slightly higher. Friday's bond selloff was only partly passed along to mortgage rates, a December Fed hike is nearly fully expected with more priced for early next year, core inflation has run a little hot and oil is firm. Helping borrowers: the gap between mortgage rates and Treasuries is still wide (about 2.19% vs. a long-run average near 1.76%), and economists expect job growth to slow to about 90,000 in November. Big swing events: the Dec 4 jobs report, the Dec 9 Fed decision and its projections, Dec 10 consumer prices, the stock market and oil headlines.",
+    "caveat": "This is professional judgment from 30+ years watching these markets, not a guarantee. One oil headline or data surprise can move rates a quarter point in a day."
+  },
+  "calendar": [
+    {
+      "date": "2026-11-23",
+      "label": "Mon, Nov 23",
+      "event": "November business surveys (S&P Global flash PMIs); $69B 2-year note sale; New York Fed President Williams speaks",
+      "impact": "medium",
+      "why": "Williams is one of the Fed's most influential voices, so any hint about the pace of hikes can move rates.",
+      "forecast": "Manufacturing 54.5; services about 55.6",
+      "prior": "Manufacturing 54.9; services 56.1",
+      "actual": "Williams said inflation near 3.5% is too high and he wouldn't rule out back-to-back hikes; 2-year notes sold at about 4.70%; Nvidia reinstated Jensen Huang as CEO and the S&P 500 jumped 4.7%",
+      "surprise": "hotter",
+      "surpriseLabel": "Fed sounded firmer on hikes",
+      "reaction": "The 10-year yield jumped early on the stock rally, then settled about unchanged near 4.92% as oil fell; mortgage rates edged up 0.01%."
+    },
+    {
+      "date": "2026-11-24",
+      "label": "Tue, Nov 24",
+      "event": "Consumer confidence (Conference Board) and September home prices; $70B 5-year note sale (10 AM PT)",
+      "impact": "medium",
+      "why": "Strong confidence points to a sturdy economy and spending, which tends to push rates up.",
+      "forecast": "92.5",
+      "prior": "91.7",
+      "actual": "103.3, highest since January 2025; Case-Shiller 20-city home prices +2.6% from a year earlier (2.7% expected); 5-year notes sold at 4.719%",
+      "surprise": "hotter",
+      "surpriseLabel": "much stronger than expected",
+      "reaction": "Bonds held up as tech stocks fell; the 10-year ended near 4.91% and the 30-year mortgage average slipped 0.02% to 7.32%."
+    },
+    {
+      "date": "2026-11-25",
+      "label": "Wed, Nov 25",
+      "event": "October PCE inflation (the Fed's preferred measure), income and spending, Q3 growth revision, durable goods orders and jobless claims (8:30 AM ET); MBA weekly survey; new home sales (10 AM ET); $44B 7-year note sale; Freddie Mac weekly survey (noon ET); Fed Beige Book (2 PM ET)",
+      "impact": "high",
+      "why": "Hotter inflation would add to the case for more Fed hikes and push rates up.",
+      "prior": "0.5% monthly (3.6% yearly); core 0.3% (3.1% yearly)",
+      "forecast": "3.8% yearly; core 3.2% yearly",
+      "actual": "PCE 0.3% monthly (3.8% yearly); core 0.3% (3.3% yearly); Q3 growth revised to 4.3% from 3.4%; jobless claims 189K, down 13K; durable goods orders +0.2%; new home sales 701K pace, up 14.2%; MBA 30-year 7.38%, purchase applications +10%; Freddie Mac 30-year 7.21%; Beige Book: 8 of 12 districts growing slightly to moderately, prices still rising moderately",
+      "surprise": "hotter",
+      "surpriseLabel": "core slightly hotter than expected",
+      "reaction": "Yields fell anyway, a move that began before the reports as tech stocks slid; the 10-year ended near 4.86%, mortgage bond prices rose about 0.29 and the 30-year mortgage average fell 0.06% to 7.26%."
+    },
+    {
+      "date": "2026-11-26",
+      "label": "Thu, Nov 26",
+      "event": "Thanksgiving: U.S. bond market closed",
+      "impact": "low"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "Fri, Nov 27",
+      "event": "October advance trade and inventory figures (8:30 AM ET); bond market closes early at 2 PM ET (SIFMA)",
+      "impact": "low",
+      "why": "A quiet holiday session; thin trading can make moves choppy.",
+      "actual": "Goods trade deficit $149.5B, wider than September's $135.1B (revised); wholesale inventories +0.9%, retail inventories +0.8%",
+      "reaction": "Bonds sold off as stocks jumped 1.6%; the 10-year closed at 4.94%, up about 0.09% from Wednesday, and the 30-year mortgage average rose 0.03% to 7.29%."
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Tue, Dec 1",
+      "event": "November factory survey (ISM manufacturing) and October job openings (JOLTS), 10 AM ET",
+      "impact": "medium",
+      "why": "Signs the economy or job market is cooling tend to pull rates down.",
+      "forecast": "ISM 55.0; openings about 7.5M",
+      "prior": "ISM 55.5; openings 7.52M"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "Wed, Dec 2",
+      "event": "ADP private payrolls for November (8:15 AM ET); MBA weekly mortgage survey",
+      "impact": "medium",
+      "why": "An early read on hiring ahead of Friday's official jobs report.",
+      "forecast": "+80K",
+      "prior": "+86K"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "Thu, Dec 3",
+      "event": "Weekly jobless claims (8:30 AM ET), November services survey (ISM services, 10 AM ET), Freddie Mac weekly survey (noon ET)",
+      "impact": "medium",
+      "why": "Services make up most of the economy, so strength there can keep inflation and rates up.",
+      "forecast": "Claims 190K; ISM services 54.6",
+      "prior": "Claims 189K; ISM services 54.5"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Fri, Dec 4",
+      "event": "November jobs report (8:30 AM ET)",
+      "impact": "high",
+      "why": "The last jobs report before the Dec 9 Fed meeting; a weak number could pull rates down, a strong one push them up.",
+      "forecast": "+90K; unemployment 4.1%",
+      "prior": "+165K; unemployment 4.1%"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wed, Dec 9",
+      "event": "Fed rate decision (meeting Dec 8-9)",
+      "impact": "high",
+      "why": "Markets expect a quarter-point hike; a surprise either way, or hints about what comes next, would move rates."
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thu, Dec 10",
+      "event": "November CPI inflation report",
+      "impact": "high",
+      "why": "Consumer inflation is the Fed's biggest worry right now, so this report can move rates sharply.",
+      "nowcast": "0.07% m/m; core 0.21% m/m"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Tue, Dec 15",
+      "event": "November wholesale inflation (PPI)",
+      "impact": "medium",
+      "why": "Rising business costs can show up later in consumer prices."
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wed, Dec 23",
+      "event": "November PCE inflation",
+      "impact": "high",
+      "why": "The Fed's preferred inflation gauge; a hot reading would add to the case for more hikes."
+    },
+    {
+      "date": "",
+      "label": "Ongoing",
+      "event": "Iran tensions in the Strait of Hormuz, including a U.S. strike on an Iranian mine-laying boat on Nov 29, and attacks on Gulf energy sites, and their effect on oil prices",
+      "impact": "medium"
+    }
+  ],
+  "talkingPoints": {
+    "buyers": "Mortgage rates are still close to a two-week low, with the daily 30-year average at 7.29% Friday and Freddie Mac's weekly survey at 7.21%. Bond yields rose late last week, and this week's jobs report and the Dec 9 Fed decision could move rates in either direction. If you're under contract or close to it, talk with Stuart about how locking, a float-down option (which lets you take a lower rate if rates drop after you lock), or waiting would each fit your closing date.",
+    "sellers": "Rates are holding around 7.2% to 7.3%, near their lowest in two weeks, and purchase mortgage applications rose about 10% in the latest week. Realistic pricing, or a seller credit buyers can use to lower their rate, can help a home stand out through the holidays.",
+    "oneLiner": "Mortgage rates are holding near a two-week low around 7.29% heading into a big week for jobs data and the Dec 9 Fed decision."
+  },
+  "scorecard": [
+    {
+      "made": "2026-10-14",
+      "base": 7.56,
+      "up": 40,
+      "flat": 35,
+      "down": 25,
+      "gradeOn": "2026-11-13",
+      "actual": 7.42,
+      "result": "miss"
+    },
+    {
+      "made": "2026-10-19",
+      "base": 7.37,
+      "up": 30,
+      "flat": 36,
+      "down": 34,
+      "gradeOn": "2026-11-18",
+      "actual": 7.48,
+      "result": "hit"
+    },
+    {
+      "made": "2026-10-26",
+      "base": 7.33,
+      "up": 32,
+      "flat": 37,
+      "down": 31,
+      "gradeOn": "2026-11-25",
+      "actual": 7.26,
+      "result": "hit"
+    },
+    {
+      "made": "2026-11-02",
+      "base": 7.27,
+      "up": 30,
+      "flat": 38,
+      "down": 32,
+      "gradeOn": "2026-12-02",
+      "actual": null,
+      "result": null
+    },
+    {
+      "made": "2026-11-09",
+      "base": 7.17,
+      "up": 33,
+      "flat": 38,
+      "down": 29,
+      "gradeOn": "2026-12-09",
+      "actual": null,
+      "result": null
+    },
+    {
+      "made": "2026-11-16",
+      "base": 7.5,
+      "up": 34,
+      "flat": 36,
+      "down": 30,
+      "gradeOn": "2026-12-16",
+      "actual": null,
+      "result": null
+    },
+    {
+      "made": "2026-11-23",
+      "base": 7.33,
+      "up": 33,
+      "flat": 36,
+      "down": 31,
+      "gradeOn": "2026-12-23",
+      "actual": null,
+      "result": null
+    },
+    {
+      "made": "2026-11-30",
+      "base": 7.29,
+      "up": 36,
+      "flat": 35,
+      "down": 29,
+      "gradeOn": "2026-12-30",
+      "actual": null,
+      "result": null
+    }
+  ],
+  "paymentCompare": [
+    {
+      "label": "Sep 10",
+      "value": 6.76,
+      "source": "Freddie Mac"
+    },
+    {
+      "label": "Nov 25",
+      "value": 7.21,
+      "source": "Freddie Mac"
+    },
+    {
+      "label": "Today",
+      "value": 7.29,
+      "source": "Mortgage News Daily"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mortgage News Daily: Mortgage Rates Only Modestly Higher (30-year 7.29% Nov 27, up 0.03%; 15-year 6.93%)",
+      "date": "Nov 27, 2026",
+      "url": "https://www.mortgagenewsdaily.com/mortgage-rates"
+    },
+    {
+      "name": "Mortgage News Daily: MND Rate Index (daily values Nov 20-27)",
+      "date": "Nov 27, 2026",
+      "url": "https://www.mortgagenewsdaily.com/mortgage-rates/mnd"
+    },
+    {
+      "name": "MortgageDaily: Mortgage Rates Weekly Recap, week of Nov 23-27 (Optimal Blue 30-year 7.14% Nov 24; 10-year 4.94% Nov 27 close)",
+      "date": "Nov 28, 2026",
+      "url": "https://www.mortgagedaily.com/rates/mortgage-rates-weekly-recap-2026-11-28/"
+    },
+    {
+      "name": "MortgageDaily: Mortgage Rates Today, Nov 27 (10-year 4.85% Nov 25, 4.94% Nov 27; jumbo 7.26% Nov 24)",
+      "date": "Nov 27, 2026",
+      "url": "https://www.mortgagedaily.com/rates/mortgage-rates-today-2026-11-27/"
+    },
+    {
+      "name": "Forbes Advisor / Mortgage Research Center: Mortgage rates today, Nov 30 (30-year 7.13%, 15-year 6.28%)",
+      "date": "Nov 30, 2026",
+      "url": "https://www.forbes.com/advisor/mortgages/mortgage-rates-11-30-26/"
+    },
+    {
+      "name": "Yahoo Finance / Zillow: Mortgage and refinance rates today, Nov 30 (30-year 7.18%; data as of Nov 24)",
+      "date": "Nov 30, 2026",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-and-refinance-interest-rates-today-monday-november-30-2026-30-year-purchase-mortgage-rates-higher-than-30-year-refi-rates-110000807.html"
+    },
+    {
+      "name": "NerdWallet / Zillow: Mortgage rates today, Nov 30 (30-year APR 7.20%)",
+      "date": "Nov 30, 2026",
+      "url": "https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-monday-november-30-2026"
+    },
+    {
+      "name": "Trading Economics: 10-Year Treasury Yield Little Changed to End November (about 4.92% Nov 30)",
+      "date": "Nov 30, 2026",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605548"
+    },
+    {
+      "name": "The Daily Economic Briefing, Nov 30 (Treasury par yields Nov 27: 10-year 4.94%; stock closes; oil settles)",
+      "date": "Nov 30, 2026",
+      "url": "https://mattforshee.substack.com/p/the-daily-economic-briefing-for-economic-109"
+    },
+    {
+      "name": "Upstox: U.S. futures signal higher open Nov 30 (Brent near $96; U.S. strike on Iranian mine-laying vessel)",
+      "date": "Nov 30, 2026",
+      "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-signal-gap-up-opening-on-nov-30-amid-mixed-global-cues-check-us-stocks-to-watch/article-204193/"
+    },
+    {
+      "name": "Charles Schwab: Stocks Set to Pop Early (CME FedWatch 99.2% December hike)",
+      "date": "Nov 27, 2026",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "name": "Central Bank Watch: Fed rate probability (Dec 9: 94.6% hike; Jan 27: 69.5%)",
+      "date": "Nov 27, 2026",
+      "url": "https://centralbank.watch/federal-reserve/"
+    },
+    {
+      "name": "Yardeni QuickTakes: Economic Week Ahead, Nov 30-Dec 4 (consensus; Fed blackout)",
+      "date": "Nov 29, 2026",
+      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-november-30-december-4/"
+    },
+    {
+      "name": "ZeroHedge: Key Events This Week: Jobs, ISMs (consensus and priors)",
+      "date": "Nov 30, 2026",
+      "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+    },
+    {
+      "name": "Gotrade: US Market Week Ahead (consensus; week's stock gains)",
+      "date": "Nov 30, 2026",
+      "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-11-30/"
+    },
+    {
+      "name": "MarketIntelLabs: CME FedWatch December 2026 probability (Nov 27, 3:45 AM CT: 98.9% hike, 1.1% hold)",
+      "date": "Nov 27, 2026",
+      "url": "https://marketintellabs.com/research/fedwatch-december-2026-probability-explained"
+    },
+    {
+      "name": "Mortgage News Daily: Mortgage Rates Improve Again as Stock Slide Continues (30-year 7.26% Nov 25, down 0.06%; 15-year 6.82%)",
+      "date": "Nov 25, 2026",
+      "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-11252026"
+    },
+    {
+      "name": "Freddie Mac PMMS release: Mortgage Rates Dip to 7.21% (15-year 6.54%)",
+      "date": "Nov 25, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/11/25/3410486/0/en/mortgage-rates-dip-to-7-21.html"
+    },
+    {
+      "name": "Freddie Mac PMMS",
+      "date": "Nov 25, 2026",
+      "url": "https://www.freddiemac.com/pmms"
+    },
+    {
+      "name": "SIFMA: Thanksgiving 2026 market close recommendations (full close Nov 26, 2 PM ET early close Nov 27)",
+      "date": "Nov 12, 2026",
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-thanksgiving-day-2026"
+    },
+    {
+      "name": "Newsquawk: MBA 30-year mortgage rate 7.38% (prev 7.35%), applications +6.1%, week ending Nov 20",
+      "date": "Nov 25, 2026",
+      "url": "https://www.newsquawk.com/headlines/us-mba-30-year-mortgage-rate-nov20-738-prev-735"
+    },
+    {
+      "name": "U.S. Real Estate Investor: MBA applications rose 6.1%, purchases up 10% (week ending Nov 20)",
+      "date": "Nov 25, 2026",
+      "url": "https://www.unitedstatesrealestateinvestor.com/mba-mortgage-applications-november-20-2026-purchase-jumped-10-percent/"
+    },
+    {
+      "name": "StockAnalysis: US PCE inflation rises to 3.8% in October as core beats forecasts (core 3.3% vs 3.2%)",
+      "date": "Nov 25, 2026",
+      "url": "https://stockanalysis.com/news/us-pce-inflation-october-2026/"
+    },
+    {
+      "name": "FRED: 10-year Treasury (DGS10), through Nov 23",
+      "date": "Nov 24, 2026",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "name": "Federal Reserve H.15 Selected Interest Rates (10-year 5.04% Nov 19; fed funds effective 3.88%; prime 7.00%)",
+      "date": "Nov 20, 2026",
+      "url": "https://www.federalreserve.gov/releases/h15/"
+    },
+    {
+      "name": "Nowflation economic calendar (consensus for PMIs, PCE, durable goods, claims, new home sales; Cleveland Fed November CPI nowcast)",
+      "date": "Nov 22, 2026",
+      "url": "https://nowflation.com/calendar"
+    },
+    {
+      "name": "Cleveland Fed Inflation Nowcasting (October PCE, November CPI estimates, updated Nov 19)",
+      "date": "Nov 19, 2026",
+      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+      "name": "Federal Reserve: Summary of Economic Projections, Sep 16, 2026",
+      "date": "Sep 16, 2026",
+      "url": "https://federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm"
+    }
+  ],
+  "keyRates": {
+    "title": "Key rates: Fed funds and prime",
+    "fedFunds": {
+      "low": 3.75,
+      "high": 4,
+      "effective": 3.88,
+      "effectiveAsOf": "2026-11-19",
+      "lastChange": "2026-09-16",
+      "lastMove": 0.25
+    },
+    "prime": {
+      "value": 7,
+      "prior": 6.75,
+      "asOf": "2026-11-19",
+      "lastChange": "2026-09-16"
+    },
+    "nextMeeting": "2026-12-09",
+    "nextMeetingLabel": "Wed, Dec 9",
+    "source": "Federal Reserve H.15 (Nov 20, 2026 release, data through Nov 19: fed funds effective 3.88%, prime 7.00%; carried forward, no Fed change since); WSJ Prime Rate via Bankrate (7.00%). No Fed rate change since Sep 16; next decision Dec 9.",
+    "history": [
+      {
+        "date": "2023-10-14",
+        "prime": 8.5
+      },
+      {
+        "date": "2024-09-18",
+        "prime": 8
+      },
+      {
+        "date": "2024-11-07",
+        "prime": 7.75
+      },
+      {
+        "date": "2024-12-18",
+        "prime": 7.5
+      },
+      {
+        "date": "2025-09-17",
+        "prime": 7.25
+      },
+      {
+        "date": "2025-10-29",
+        "prime": 7
+      },
+      {
+        "date": "2025-12-10",
+        "prime": 6.75
+      },
+      {
+        "date": "2026-09-16",
+        "prime": 7
+      }
+    ],
+    "historyNote": "Prime changes on the day of each Fed decision. The Fed funds range is prime minus 3% (top) and minus 3.25% (bottom). Oct 2023 value is the rate in effect since Jul 26, 2023."
+  },
+  "largeMoveConfirmed": false,
+  "status": "published",
+  "checks": [
+    {
+      "name": "Headline, takeaway and tile reason are filled in",
+      "ok": true,
+      "detail": "",
+      "source": "morning"
+    },
+    {
+      "name": "Today's 30-year rate is in a realistic range (4%-10%)",
+      "ok": true,
+      "detail": "7.29%",
+      "source": "morning"
+    },
+    {
+      "name": "One-day move is normal (under 0.35%), or confirmed by two sources",
+      "ok": true,
+      "detail": "Move: 0.03%",
+      "source": "morning"
+    },
+    {
+      "name": "The 30-day odds add up to 100%",
+      "ok": true,
+      "detail": "100",
+      "source": "morning"
+    },
+    {
+      "name": "The update is dated within the last 4 days",
+      "ok": true,
+      "detail": "2026-11-30",
+      "source": "morning"
+    },
+    {
+      "name": "At least two sources, each with a date and link",
+      "ok": true,
+      "detail": "28 sources",
+      "source": "morning"
+    },
+    {
+      "name": "Headline rate agrees with at least one other survey (within 0.25%)",
+      "ok": true,
+      "detail": "7 surveys within range",
+      "source": "morning"
+    },
+    {
+      "name": "No guarantees or lock/float advice in the wording",
+      "ok": true,
+      "detail": "",
+      "source": "morning"
+    },
+    {
+      "name": "Every driver has a title and explanation",
+      "ok": true,
+      "detail": "",
+      "source": "morning"
+    },
+    {
+      "name": "Disclaimer pieces present (outlook caveat, sources dated)",
+      "ok": true,
+      "detail": "",
+      "source": "morning"
+    },
+    {
+      "name": "Fed meeting outcomes add up to 100% (within 1 for rounding)",
+      "ok": true,
+      "detail": "100",
+      "source": "morning"
+    },
+    {
+      "name": "Fed odds show when they were read",
+      "ok": true,
+      "detail": "",
+      "source": "morning"
+    }
+  ],
+  "publishedBy": "Morning task"
+}
