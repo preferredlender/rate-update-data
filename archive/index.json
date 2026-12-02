@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-02",
+      "headline": "Rates Jump as Job Openings Surge and Yields Top 5%",
+      "direction": "up",
+      "rate": 7.41
+    },
+    {
       "date": "2026-12-01",
       "headline": "Rates Hold Steady as Yields Climb Toward 5%",
       "direction": "flat",
