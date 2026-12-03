@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "normalGap": {
   "avg": 1.76,
   "low": 1.44,
@@ -662,8 +662,7 @@
   {
    "date": "2026-11",
    "rate": 7.2,
-   "ten": 4.98,
-   "partial": true
+   "ten": 4.98
   }
  ],
  "productsMonthly": [
@@ -1260,8 +1259,7 @@
   {
    "date": "2026-11",
    "conf": 7.169,
-   "jumbo": 7.32,
-   "partial": true
+   "jumbo": 7.32
   }
  ],
  "daily": [
@@ -1846,6 +1844,12 @@
    "ten": 4.93,
    "conf": 7.163,
    "jumbo": 7.428
+  },
+  {
+   "date": "2026-12-01",
+   "ten": 5.06,
+   "conf": 7.238,
+   "jumbo": null
   }
  ],
  "sources": [
