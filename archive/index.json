@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-04",
+      "headline": "Rates Hold Steady as Surprise Job Loss Lifts Bonds",
+      "direction": "flat",
+      "rate": 7.44
+    },
+    {
       "date": "2026-12-03",
       "headline": "Rates Edge Up Again as Lenders Catch Up to Selloff",
       "direction": "up",
