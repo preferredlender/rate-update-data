@@ -2,6 +2,15 @@
   "keepWeeks": 13,
   "weeks": [
     {
+      "weekEnd": "2026-12-04",
+      "weekStart": "2026-11-30",
+      "weekLabel": "Week of Nov 30 \u2013 Dec 4, 2026",
+      "headline": "Rates Give Back Half the Week's Jump After Surprise Job Loss",
+      "direction": "up",
+      "start": 7.29,
+      "end": 7.37
+    },
+    {
       "weekEnd": "2026-11-27",
       "weekStart": "2026-11-23",
       "weekLabel": "Week of Nov 23\u201327, 2026",
