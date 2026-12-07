@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-07",
+      "headline": "Rates Ease as Weak Jobs Report Lifts Bonds",
+      "direction": "down",
+      "rate": 7.37
+    },
+    {
       "date": "2026-12-04",
       "headline": "Rates Hold Steady as Surprise Job Loss Lifts Bonds",
       "direction": "flat",
@@ -120,18 +126,6 @@
       "headline": "Oil Slide Offsets Jobs Jolt; Rates Hold at Lows",
       "direction": "flat",
       "rate": 7.17
-    },
-    {
-      "date": "2026-11-05",
-      "headline": "Election Rally Pulls Mortgage Rates Lower",
-      "direction": "down",
-      "rate": 7.22
-    },
-    {
-      "date": "2026-11-04",
-      "headline": "Democrats Sweep Congress, and Bonds Rally",
-      "direction": "flat",
-      "rate": 7.3
     }
   ]
 }
