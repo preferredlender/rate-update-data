@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-09",
+      "headline": "Rates Hold Steady as Fed Decision Day Arrives",
+      "direction": "flat",
+      "rate": 7.35
+    },
+    {
       "date": "2026-12-08",
       "headline": "Rates Hold Steady as Bonds Wait on the Fed",
       "direction": "flat",
