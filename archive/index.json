@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-10",
+      "headline": "Rates Hold Steady After Fed Hike, Inflation Report",
+      "direction": "flat",
+      "rate": 7.33
+    },
+    {
       "date": "2026-12-09",
       "headline": "Rates Hold Steady as Fed Decision Day Arrives",
       "direction": "flat",
@@ -132,12 +138,6 @@
       "headline": "Hotter Inflation Puts Rates' Recent Lows at Risk",
       "direction": "flat",
       "rate": 7.18
-    },
-    {
-      "date": "2026-11-09",
-      "headline": "Oil Slide Offsets Jobs Jolt; Rates Hold at Lows",
-      "direction": "flat",
-      "rate": 7.17
     }
   ]
 }
