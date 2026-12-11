@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-11",
+      "headline": "Mortgage Rates Hold Steady as Stocks Tumble",
+      "direction": "flat",
+      "rate": 7.33
+    },
+    {
       "date": "2026-12-10",
       "headline": "Rates Hold Steady After Fed Hike, Inflation Report",
       "direction": "flat",
@@ -132,12 +138,6 @@
       "headline": "Hot Inflation and a Weak Bond Sale Lift Rates",
       "direction": "up",
       "rate": 7.3
-    },
-    {
-      "date": "2026-11-10",
-      "headline": "Hotter Inflation Puts Rates' Recent Lows at Risk",
-      "direction": "flat",
-      "rate": 7.18
     }
   ]
 }
