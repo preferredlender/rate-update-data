@@ -2,6 +2,15 @@
   "keepWeeks": 13,
   "weeks": [
     {
+      "weekEnd": "2026-12-11",
+      "weekStart": "2026-12-07",
+      "weekLabel": "Week of Dec 7\u201311, 2026",
+      "headline": "Rates Slip to a One-Month Low as the Fed Hikes Again",
+      "direction": "down",
+      "start": 7.37,
+      "end": 7.25
+    },
+    {
       "weekEnd": "2026-12-04",
       "weekStart": "2026-11-30",
       "weekLabel": "Week of Nov 30 \u2013 Dec 4, 2026",

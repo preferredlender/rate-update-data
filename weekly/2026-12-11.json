@@ -1,0 +1,424 @@
+{
+  "kind": "weekly",
+  "schemaVersion": 1,
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-11",
+  "weekLabel": "Week of Dec 7\u201311, 2026",
+  "direction": "down",
+  "closes": [
+    {
+      "date": "2026-12-04",
+      "value": 7.37
+    },
+    {
+      "date": "2026-12-07",
+      "value": 7.35
+    },
+    {
+      "date": "2026-12-08",
+      "value": 7.35
+    },
+    {
+      "date": "2026-12-09",
+      "value": 7.33
+    },
+    {
+      "date": "2026-12-10",
+      "value": 7.33
+    },
+    {
+      "date": "2026-12-11",
+      "value": 7.25
+    }
+  ],
+  "tenCloses": [
+    {
+      "date": "2026-12-04",
+      "value": 5.01
+    },
+    {
+      "date": "2026-12-07",
+      "value": 5.01
+    },
+    {
+      "date": "2026-12-08",
+      "value": 5.01
+    },
+    {
+      "date": "2026-12-09",
+      "value": 4.92
+    },
+    {
+      "date": "2026-12-10",
+      "value": 4.89
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-07",
+      "label": "Mon, Dec 7",
+      "headline": "Rates Ease as Weak Jobs Report Lifts Bonds",
+      "direction": "down",
+      "rate": 7.37,
+      "rateAsOf": "2026-12-04"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "Tue, Dec 8",
+      "headline": "Rates Hold Steady as Bonds Wait on the Fed",
+      "direction": "flat",
+      "rate": 7.35,
+      "rateAsOf": "2026-12-07"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wed, Dec 9",
+      "headline": "Rates Hold Steady as Fed Decision Day Arrives",
+      "direction": "flat",
+      "rate": 7.35,
+      "rateAsOf": "2026-12-08"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thu, Dec 10",
+      "headline": "Rates Hold Steady After Fed Hike, Inflation Report",
+      "direction": "flat",
+      "rate": 7.33,
+      "rateAsOf": "2026-12-09"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Fri, Dec 11",
+      "headline": "Mortgage Rates Hold Steady as Stocks Tumble",
+      "direction": "flat",
+      "rate": 7.33,
+      "rateAsOf": "2026-12-10"
+    }
+  ],
+  "rates": {
+    "thirty": {
+      "start": 7.37,
+      "startDate": "2026-12-04",
+      "end": 7.25,
+      "endDate": "2026-12-11",
+      "change": -0.12,
+      "high": 7.37,
+      "low": 7.25,
+      "source": "Mortgage News Daily 30-year fixed index, daily closes"
+    },
+    "tenYear": {
+      "start": 5.01,
+      "startDate": "2026-12-04",
+      "end": 4.89,
+      "endDate": "2026-12-10",
+      "change": -0.12,
+      "high": 5.01,
+      "low": 4.89,
+      "source": "10-year Treasury yield, daily closes (from each morning's report)"
+    },
+    "freddie": {
+      "value": 7.23,
+      "prior": 7.21,
+      "priorLabel": "Dec 3",
+      "asOf": "2026-12-10",
+      "source": "Freddie Mac PMMS"
+    }
+  },
+  "fedOdds": {
+    "title": "Odds of a Fed hike on Jan 27",
+    "start": {
+      "low": 94,
+      "high": 95,
+      "date": "2026-12-07",
+      "title": "Odds of a Fed hike on Dec 9"
+    },
+    "end": {
+      "low": 76,
+      "high": 78,
+      "date": "2026-12-11",
+      "title": "Odds of a Fed hike on Jan 27"
+    },
+    "sameMeeting": false
+  },
+  "callCheck": {
+    "made": "2026-12-07",
+    "base": 7.37,
+    "up": 33,
+    "flat": 36,
+    "down": 31,
+    "flatBand": 0.125,
+    "end": 7.25,
+    "endDate": "2026-12-11",
+    "move": -0.12,
+    "soFar": "same",
+    "leaning": "same",
+    "gradeOn": "2027-01-06"
+  },
+  "fridayClose": {
+    "date": "2026-12-11",
+    "value": 7.25,
+    "source": "Mortgage News Daily, Dec 11"
+  },
+  "fridayTen": null,
+  "updated": "2026-12-11T13:59:31-08:00",
+  "updatedLabel": "Friday, December 11, 2026 \u00b7 1:59 PM PT",
+  "headline": "Rates Slip to a One-Month Low as the Fed Hikes Again",
+  "tileReason": "Mortgage rates eased to 7.25%, the lowest since Nov 9, as falling stocks and oil pulled bond yields down in a week the Fed raised its rate.",
+  "takeaway": "Mortgage rates ended the week a little lower. Mortgage News Daily's 30-year average closed Friday at 7.25%, down 0.12% from 7.37% the Friday before and the lowest since Nov 9. Most of that came Friday, a 0.08% drop after four days of tiny moves, while Freddie Mac's weekly survey, which averages rates over several days, edged up to 7.23% from 7.21%.\n\nFalling stocks did most of the work. A tech-led selloff, capped by Thursday's roughly 2.9% drop in the S&P 500 on worries about paying for AI data centers and more Fed hikes, sent investors into the safety of government bonds. The 10-year Treasury yield, which mortgage rates tend to follow, fell from 5.01% last Friday to 4.89% Thursday (one market report put Thursday's close nearer 4.93%) and was still near 4.89% Friday afternoon even as stocks bounced.\n\nCheaper oil helped, while inflation news was a wash. Brent oil slid from about $93 a barrel Monday to around $85 Friday, its lowest in about four months, as fears of a wider war with Iran eased, and cheaper fuel takes some pressure off inflation. November's consumer price report matched forecasts, with prices still up 3.7% over the year, and this week's sales of 3-, 10- and 30-year Treasury debt all went smoothly, so neither pushed rates much either way.\n\nLenders passed along only part of the bond rally. The gap between the Optimal Blue conforming index, which tracks rates borrowers actually locked, and the 10-year Treasury widened to about 2.28% on Dec 9 from about 2.19% on Dec 4, well above its long-run average of about 1.76%. That extra cushion leaves room for mortgage rates to catch up if lower bond yields hold.\n\nThe Fed raised its rate as expected and pointed to more hikes. Its short-term rate rose a quarter point to 4.00%-4.25% on Wednesday, a move futures markets had priced at about 95% odds, and officials' new projections imply roughly two more hikes in 2027. Futures now put about 76% to 78% odds on another hike at the Jan 26-27 meeting, one reason long-term rates haven't fallen further; these are market expectations, not a Fed forecast.\n\nNext week brings fresh inflation and spending numbers. Wholesale prices come out Tuesday, retail sales Wednesday, and housing starts plus a 20-year Treasury bond sale Thursday. In Washington, the Senate cleared a key 85-14 procedural vote Friday on a stopgap bill that funds the government into March, with a final vote expected before the deadline at the end of the day.",
+  "drivers": [
+    {
+      "title": "Stock selloff sent money into bonds",
+      "effect": "down",
+      "weight": 3,
+      "text": "Tech-led stock losses all week, ending with Thursday's roughly 2.9% drop in the S&P 500, pushed investors toward safer Treasury bonds. That buying pulled the 10-year yield from 5.01% to about 4.89%, giving lenders room to trim rates, most visibly on Friday."
+    },
+    {
+      "title": "Fed hiked and signaled more",
+      "effect": "up",
+      "weight": 2,
+      "text": "The Fed raised its rate a quarter point to 4.00%-4.25% and its projections imply about two more hikes in 2027, with futures at about 76% to 78% odds of one in late January. Expectations of higher short-term rates kept long-term rates from falling further."
+    },
+    {
+      "title": "Oil fell to a four-month low",
+      "effect": "down",
+      "weight": 2,
+      "text": "Brent oil dropped from about $93 a barrel Monday to about $85 Friday as fears of a wider Iran conflict eased. Cheaper fuel helps cool inflation, which makes bonds more attractive and nudges yields and mortgage rates lower."
+    },
+    {
+      "title": "Smooth Treasury debt sales",
+      "effect": "down",
+      "weight": 1,
+      "text": "The government sold about $119 billion of 3-, 10- and 30-year debt with steady to strong demand. Sales that go smoothly keep yields from jumping, so they removed one risk to rates this week."
+    },
+    {
+      "title": "Inflation still well above target",
+      "effect": "up",
+      "weight": 1,
+      "text": "November consumer prices matched forecasts, with yearly inflation at 3.7% and 2.9% without food and energy, still well above the Fed's 2% goal. With no surprise, bond buyers had no new reason to push rates lower, and bonds briefly weakened after the report."
+    }
+  ],
+  "nextWeek": [
+    {
+      "date": "2026-12-15",
+      "label": "Tue, Dec 15",
+      "event": "November producer price index, or wholesale inflation (8:30 AM ET)",
+      "impact": "medium",
+      "why": "Shows price pressure before it reaches shoppers; a hot reading could lift bond yields and mortgage rates, a soft one could ease them."
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Wed, Dec 16",
+      "event": "November retail sales (8:30 AM ET)",
+      "impact": "high",
+      "why": "Holiday-season spending is a key read on the economy; strong sales could push yields up, while a weak number could pull rates down."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Thu, Dec 17",
+      "event": "November housing starts and import prices (8:30 AM ET)",
+      "impact": "low",
+      "why": "Builders' activity matters for housing supply, but these reports rarely move mortgage rates much on their own."
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Thu, Dec 17",
+      "event": "20-year Treasury bond sale (reopening)",
+      "impact": "medium",
+      "why": "Weak demand for long-term government debt can push yields, and the mortgage rates that follow them, higher."
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Fri, Dec 18",
+      "event": "University of Michigan consumer sentiment, final December reading (date to be confirmed)",
+      "impact": "low",
+      "why": "Includes consumers' inflation expectations, which the Fed watches; a big change could nudge bond yields."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mortgage News Daily: Lowest Mortgage Rates in Over a Month (30-year 7.25%, down 0.08%)",
+      "date": "Dec 11, 2026",
+      "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12112026"
+    },
+    {
+      "name": "Mortgage News Daily: Bonds Bounce With Oil But Fairly Uneventfully (10-year about 4.89% at 3 PM ET)",
+      "date": "Dec 11, 2026",
+      "url": "https://www.mortgagenewsdaily.com/markets/mbs-recap-12112026"
+    },
+    {
+      "name": "Mortgage News Daily: Flat Mortgage Rates After Flat Inflation Data",
+      "date": "Dec 10, 2026",
+      "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12102026"
+    },
+    {
+      "name": "The Private Banker: Wall Street rebounds from a 2.9% S&P 500 rout as oil slump pulls the 10-year toward 4.87% (Brent about $85; puts Thursday's 10-year close at 4.93%)",
+      "date": "Dec 11, 2026",
+      "url": "https://leprivatebanker.com/2026/12/11/wall-street-rebounds-from-a-2-9-sp-500-rout-as-an-oil-slump-pulls-the-10-year-yield-toward-4-87/"
+    },
+    {
+      "name": "Freddie Mac Primary Mortgage Market Survey (30-year 7.23%, Dec 10)",
+      "date": "Dec 10, 2026",
+      "url": "https://www.freddiemac.com/pmms"
+    },
+    {
+      "name": "Federal Reserve: Summary of Economic Projections (4.6% by end of 2027)",
+      "date": "Dec 9, 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+      "name": "FRED: Optimal Blue 30-year conforming index (OBMMIC30YF)",
+      "date": "Dec 10, 2026",
+      "url": "https://fred.stlouisfed.org/series/OBMMIC30YF"
+    },
+    {
+      "name": "FRED: 10-year Treasury yield (DGS10)",
+      "date": "Dec 10, 2026",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "name": "BLS: The Employment Situation, November 2026",
+      "date": "Dec 4, 2026",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    {
+      "name": "RTTNews: Three-year note auction attracts above-average demand",
+      "date": "Dec 7, 2026",
+      "url": "https://www.rttnews.com/3721040/three-year-note-auction-attracts-above-average-demand.aspx"
+    },
+    {
+      "name": "Helious: 10-year note auction Dec 8 (in line)",
+      "date": "Dec 8, 2026",
+      "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
+    },
+    {
+      "name": "Kiplinger: December Fed meeting live updates (FedWatch 94.9% / 5.1%)",
+      "date": "Dec 8, 2026",
+      "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+    },
+    {
+      "name": "GSM Global News: Senate votes 85-14 to end debate on House funding bill",
+      "date": "Dec 11, 2026",
+      "url": "https://gsmglobalnews.com/article/d20261211-rt1135-senatecloture1.html"
+    },
+    {
+      "name": "Government Executive: Stopgap funding bill clears early Senate vote",
+      "date": "Dec 11, 2026",
+      "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    },
+    {
+      "name": "BLS: December 2026 release schedule (PPI Dec 15; import prices Dec 17)",
+      "date": "Dec 11, 2026",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "name": "Census Bureau: Economic indicators calendar 2026 (retail sales Dec 16; housing starts Dec 17)",
+      "date": "Dec 11, 2026",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+    },
+    {
+      "name": "U.S. Treasury: Tentative auction schedule, Q4 2026 (20-year bond Dec 17)",
+      "date": "Dec 11, 2026",
+      "url": "https://home.treasury.gov/system/files/221/TentativeAuctionScheduleQ42026.pdf"
+    },
+    {
+      "name": "Wise Voter: Retail sales and producer price data lead week of releases starting Dec 14",
+      "date": "Dec 10, 2026",
+      "url": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
+    }
+  ],
+  "talkingPoints": {
+    "buyers": "Rates ended the week at 7.25% on the daily 30-year average, the lowest since early November, down from 7.37% a week ago. Even a small dip helps: on a $400,000 loan, each 0.125% is roughly $30 to $35 a month. Daily moves are hard to call with more Fed hikes expected next year, so talk with Stuart about how your closing date, your budget and options like a float-down fit together.",
+    "sellers": "Buyers got a little relief this week, with the daily average at its lowest in about a month. Rates are still above 7%, so realistic pricing or a seller credit buyers can use to lower their rate can still help a listing stand out heading into the holidays.",
+    "oneLiner": "Mortgage rates slipped to about 7.25% this week, the lowest in a month, even as the Fed raised its rate."
+  },
+  "status": "published",
+  "checks": [
+    {
+      "name": "Every number matches the daily reports in the archive",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    },
+    {
+      "name": "The week's 30-year rates are in a realistic range (4%-10%)",
+      "ok": true,
+      "detail": "7.37 -> 7.25",
+      "source": "weekly"
+    },
+    {
+      "name": "The week's move is normal (under 0.75%), or confirmed by two sources",
+      "ok": true,
+      "detail": "Move: 0.12%",
+      "source": "weekly"
+    },
+    {
+      "name": "Friday's close (if added) has a source",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    },
+    {
+      "name": "Headline, story and tile reason are filled in",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    },
+    {
+      "name": "Headline is under 70 characters",
+      "ok": true,
+      "detail": "52 characters",
+      "source": "weekly"
+    },
+    {
+      "name": "The story has 4 to 7 paragraphs",
+      "ok": true,
+      "detail": "6 paragraphs",
+      "source": "weekly"
+    },
+    {
+      "name": "3 to 5 drivers, each with a title, effect, weight and explanation",
+      "ok": true,
+      "detail": "5 drivers",
+      "source": "weekly"
+    },
+    {
+      "name": "Next week's calendar has dated events",
+      "ok": true,
+      "detail": "5 events",
+      "source": "weekly"
+    },
+    {
+      "name": "Buyers, sellers and one-sentence talking points are filled in",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    },
+    {
+      "name": "At least two sources, each with a date and link",
+      "ok": true,
+      "detail": "18 sources",
+      "source": "weekly"
+    },
+    {
+      "name": "Dated within the last 4 days",
+      "ok": true,
+      "detail": "2026-12-11",
+      "source": "weekly"
+    },
+    {
+      "name": "No guarantees or lock/float advice in the wording",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    },
+    {
+      "name": "Never sends readers to another lender",
+      "ok": true,
+      "detail": "",
+      "source": "weekly"
+    }
+  ],
+  "largeMoveConfirmed": false,
+  "publishedBy": "Friday task",
+  "publishedAt": "2026-12-11T22:01:21+00:00"
+}
