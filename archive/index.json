@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-14",
+      "headline": "Mortgage Rates Drop to One-Month Low as Oil Slides",
+      "direction": "down",
+      "rate": 7.25
+    },
+    {
       "date": "2026-12-11",
       "headline": "Mortgage Rates Hold Steady as Stocks Tumble",
       "direction": "flat",
@@ -120,24 +126,6 @@
       "headline": "Lenders Catch Up to Bond Selloff; Rates Near 7.5%",
       "direction": "up",
       "rate": 7.5
-    },
-    {
-      "date": "2026-11-13",
-      "headline": "Bond Selloff Deepens as Fed Hike Nears; PPI Tame",
-      "direction": "up",
-      "rate": 7.42
-    },
-    {
-      "date": "2026-11-12",
-      "headline": "Bond Selloff Resumes as Fed Hike Bets Firm Up",
-      "direction": "up",
-      "rate": 7.3
-    },
-    {
-      "date": "2026-11-11",
-      "headline": "Hot Inflation and a Weak Bond Sale Lift Rates",
-      "direction": "up",
-      "rate": 7.3
     }
   ]
 }
