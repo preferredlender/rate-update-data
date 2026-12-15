@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-15",
+      "headline": "Rates Hold at One-Month Low as Wholesale Prices Firm",
+      "direction": "flat",
+      "rate": 7.25
+    },
+    {
       "date": "2026-12-14",
       "headline": "Mortgage Rates Drop to One-Month Low as Oil Slides",
       "direction": "down",
