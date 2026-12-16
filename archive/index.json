@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-16",
+      "headline": "Rates Dip to Five-Week Low as Stocks Slide",
+      "direction": "flat",
+      "rate": 7.24
+    },
+    {
       "date": "2026-12-15",
       "headline": "Rates Hold at One-Month Low as Wholesale Prices Firm",
       "direction": "flat",
