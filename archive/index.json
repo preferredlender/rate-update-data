@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-17",
+      "headline": "Rates Steady as Bond Yields Climb Back Up",
+      "direction": "flat",
+      "rate": 7.25
+    },
+    {
       "date": "2026-12-16",
       "headline": "Rates Dip to Five-Week Low as Stocks Slide",
       "direction": "flat",
@@ -132,12 +138,6 @@
       "headline": "Fed Hike Talk Keeps Mortgage Rates Pinned Near 7.5%",
       "direction": "flat",
       "rate": 7.51
-    },
-    {
-      "date": "2026-11-16",
-      "headline": "Lenders Catch Up to Bond Selloff; Rates Near 7.5%",
-      "direction": "up",
-      "rate": 7.5
     }
   ]
 }
