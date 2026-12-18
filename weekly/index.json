@@ -2,6 +2,15 @@
   "keepWeeks": 13,
   "weeks": [
     {
+      "weekEnd": "2026-12-18",
+      "weekStart": "2026-12-14",
+      "weekLabel": "Week of Dec 14\u201318, 2026",
+      "headline": "Rates Climb Back Up as Stocks Rally and Oil Jumps",
+      "direction": "up",
+      "start": 7.25,
+      "end": 7.37
+    },
+    {
       "weekEnd": "2026-12-11",
       "weekStart": "2026-12-07",
       "weekLabel": "Week of Dec 7\u201311, 2026",
