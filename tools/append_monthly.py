@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds one month's value to local-market.json or economy.json.
+"""Adds one month's value to local-market.json, socal-housing.json or economy.json.
 
 Usage:
   python3 tools/append_monthly.py local-market.json oc.active 2026-10 4610
@@ -7,6 +7,7 @@ Usage:
 
 Series keys:
   local-market.json  <geo>.<metric>, geo = oc | la | sd | us, metric = active | dom | price | pending | cuts
+  socal-housing.json <geo>.<metric>, geo = oc | la | riv | sb | ven | us, metric = active | newl | pending | dom | price
   economy.json       cpi | core | pce | unrate | jobs
 
 The month must be the next month after the last one stored (no gaps, no rewriting history).
@@ -16,7 +17,7 @@ import datetime, json, sys
 
 LIMITS = {  # (min, max, max relative change vs prior month) ; None = no relative check
     "active": (0, 5_000_000, 0.45), "dom": (5, 200, 0.6), "price": (50_000, 10_000_000, 0.15),
-    "pending": (0, 5_000_000, 0.6), "cuts": (0, 5_000_000, 0.8),
+    "pending": (0, 5_000_000, 0.6), "cuts": (0, 5_000_000, 0.8), "newl": (0, 5_000_000, 1.2),
     "cpi": (-3, 15, None), "core": (-3, 15, None), "pce": (-3, 15, None), "unrate": (1, 20, None), "jobs": (-2000, 2000, None),
 }
 
@@ -35,7 +36,7 @@ def main():
         metric = key
         arr = d["series"][metric]
     value = float(raw)
-    if metric in ("active", "dom", "price", "pending", "cuts", "jobs"):
+    if metric in ("active", "dom", "price", "pending", "cuts", "newl", "jobs"):
         value = int(round(value))
     want = month_index(d["start"], ym)
     if want != len(arr):

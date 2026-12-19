@@ -6,6 +6,7 @@ Data for the Daily Rate Update on thepreferredlender.com.
 - `archive/` — dated copies of the last 30 days, plus `index.json`
 - `market-detail.json` — rate gap tracker and jumbo vs. conforming history (updated each morning by `tools/market_detail.py`; FRED data)
 - `local-market.json` — Realtor.com county listing data (monthly, via FRED)
+- `socal-housing.json` — Realtor.com listing data for Orange, Los Angeles, Riverside, San Bernardino and Ventura counties (monthly, via FRED), for the local report
 - `economy.json` — inflation, unemployment and jobs (monthly, via FRED)
 - `market-closes.json` — each trading day's final rates, 10-year yield and mortgage bond price (`tools/market_closes.py`), for the Daily Market Brief
 - `forecasts.json` — one locked 5-day range (and a trial next-day lean) per trading day, with grades (`tools/forecast.py`)
