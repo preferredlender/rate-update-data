@@ -344,14 +344,14 @@
     {
       "date": "2026-12-22",
       "label": "Tue, Dec 22",
-      "event": "December consumer confidence (date to be confirmed)",
+      "event": "December consumer confidence (10 AM ET)",
       "impact": "low",
       "why": "Another read on how households feel about jobs and prices."
     },
     {
       "date": "2026-12-23",
       "label": "Wed, Dec 23",
-      "event": "November PCE inflation and third estimate of Q3 GDP (8:30 AM ET)",
+      "event": "November PCE inflation, third estimate of Q3 GDP and weekly jobless claims (8:30 AM ET)",
       "impact": "high",
       "why": "The Fed's preferred inflation gauge; a hot reading would add to the case for more hikes.",
       "nowcast": "0.06% m/m (3.70% y/y); core 0.25% m/m, 3.36% y/y (Cleveland Fed model estimate, updated Dec 18)",
@@ -360,7 +360,7 @@
     {
       "date": "2026-12-24",
       "label": "Thu, Dec 24",
-      "event": "Christmas Eve: early close for the bond market; weekly jobless claims",
+      "event": "Christmas Eve: early close for the bond market",
       "impact": "low",
       "why": "Thin holiday trading can make rate moves a little jumpier than usual."
     },

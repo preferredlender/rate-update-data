@@ -27,6 +27,8 @@ Write these fields in `weekly-draft.json` using the week's daily reports first, 
 - `largeMoveConfirmed: true` only if the week's 30-year move is 0.75% or more and two independent sources confirm it.
 - Never say rates "will" do anything. The outlook check in `callCheck` is a 30-day call graded later; describe this week as "so far".
 
+- Then refresh `calendar.json` by TASK.md step 4f (next week's forecasts are usually posted by Friday afternoon), and make `nextWeek` match it.
+
 ## 4. Check
 Run `python3 tools/weekly.py validate weekly-draft.json --write`.
 

@@ -203,6 +203,7 @@
       "label": "Tue, Dec 22",
       "event": "December consumer confidence (10 AM ET)",
       "impact": "low",
+      "forecast": "About 101.8",
       "prior": "103.3 (November)",
       "why": "Shows how households feel about jobs and prices; a big surprise could nudge bond yields."
     },
@@ -211,7 +212,7 @@
       "label": "Tue, Dec 22",
       "event": "20-year Treasury bond sale, about $13 billion (1 PM ET)",
       "impact": "medium",
-      "why": "Weak demand for long-term government debt can push up yields and the mortgage rates that follow them. Last week's edition listed this sale for Dec 17; auction calendars now show Dec 22."
+      "why": "Weak demand for long-term government debt can push up yields and the mortgage rates that follow them."
     },
     {
       "date": "2026-12-23",
@@ -227,16 +228,25 @@
       "label": "Wed, Dec 23",
       "event": "Third-quarter economic growth, third estimate, and November durable goods orders (8:30 AM ET)",
       "impact": "medium",
-      "prior": "Growth 4.3% (second estimate)",
+      "forecast": "Growth 4.3%; durable goods orders -0.5%",
+      "prior": "Growth 4.3% (second estimate); durable goods orders +0.2% (October)",
       "why": "Strong growth and business orders can keep inflation worries alive, which tends to push rates up."
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wed, Dec 23",
+      "event": "Weekly jobless claims, a day early for the holiday (8:30 AM ET)",
+      "impact": "low",
+      "forecast": "About 190K",
+      "prior": "181K",
+      "why": "Shows whether layoffs are picking up."
     },
     {
       "date": "2026-12-24",
       "label": "Thu, Dec 24",
-      "event": "Weekly jobless claims (8:30 AM ET); bond market closes early at 2 PM ET",
+      "event": "Christmas Eve: early close for the bond market (2 PM ET)",
       "impact": "low",
-      "prior": "181K",
-      "why": "Shows whether layoffs are picking up; thin holiday trading can make rate moves jumpier."
+      "why": "Thin holiday trading can make rate moves jumpier than usual."
     },
     {
       "date": "2026-12-25",

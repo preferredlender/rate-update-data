@@ -1,0 +1,245 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-19",
+ "through": "2027-01-17",
+ "note": "Full calendar of rate-moving news for the Daily Market Brief. Checked by tools/calendar_check.py. forecast only where sources agree; where they differ slightly, a rounded figure marked About.",
+ "events": [
+  {
+   "date": "2026-12-22",
+   "label": "Tue, Dec 22",
+   "event": "December consumer confidence (10 AM ET)",
+   "impact": "low",
+   "forecast": "About 101.8",
+   "prior": "103.3 (November)",
+   "why": "Shows how households feel about jobs and prices; a big surprise could nudge bond yields.",
+   "source": "FHLBank New York (Bloomberg survey); Trading Economics"
+  },
+  {
+   "date": "2026-12-22",
+   "label": "Tue, Dec 22",
+   "event": "20-year Treasury bond sale, about $13 billion (1 PM ET)",
+   "impact": "medium",
+   "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
+   "source": "Treasury auction calendar"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "November PCE inflation, the Fed's preferred gauge (8:30 AM ET)",
+   "impact": "high",
+   "forecast": "Core +0.2% m/m, 3.3% y/y; overall unchanged for the month",
+   "prior": "+0.3% m/m, 3.8% y/y; core +0.3% m/m, 3.3% y/y (October)",
+   "why": "A hot reading would add to the case for more Fed hikes and could lift mortgage rates; a soft one could ease them.",
+   "source": "Economic Weekly; Trading Economics; Newsquawk"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "Third-quarter economic growth, third estimate (8:30 AM ET)",
+   "impact": "medium",
+   "forecast": "4.3%",
+   "prior": "4.3% (second estimate)",
+   "why": "This is the final revision, so it usually matters only if the number changes. Stronger growth tends to push rates up.",
+   "source": "FHLBank New York; Trading Economics"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "November durable goods orders (8:30 AM ET)",
+   "impact": "medium",
+   "forecast": "-0.5%",
+   "prior": "+0.2% (October)",
+   "why": "Shows how much businesses are ordering. Strong orders can keep inflation worries alive, which tends to push rates up.",
+   "source": "Trading Economics; Longbridge"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "November personal income and spending (8:30 AM ET)",
+   "impact": "low",
+   "forecast": "Income +0.3%, spending +0.3%",
+   "prior": "Income +0.7%, spending +0.3% (October)",
+   "why": "Strong spending keeps the economy and prices firm, which tends to hold rates up.",
+   "source": "FHLBank New York; Trading Economics"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "Weekly jobless claims (8:30 AM ET)",
+   "impact": "low",
+   "forecast": "About 190K",
+   "prior": "181K",
+   "why": "Shows whether layoffs are picking up. Fewer layoffs point to a stronger economy, which tends to hold rates up. Out a day early this week for the holiday.",
+   "source": "U.S. Department of Labor schedule; Longbridge"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "November new home sales (10 AM ET)",
+   "impact": "low",
+   "forecast": "About 655K to 660K",
+   "prior": "701K (October)",
+   "why": "A read on housing demand. It rarely moves rates much on its own.",
+   "source": "FHLBank New York; Trading Economics"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Wed, Dec 23",
+   "event": "5-year inflation-protected and 2-year floating-rate note sales, about $52 billion (1 PM ET)",
+   "impact": "low",
+   "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
+   "source": "Treasury auction calendar"
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Thu, Dec 24",
+   "event": "Christmas Eve: early close for the bond market (2 PM ET)",
+   "impact": "low",
+   "why": "Thin holiday trading can make rate moves jumpier than usual.",
+   "source": "SIFMA"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Fri, Dec 25",
+   "event": "Christmas Day: bond and stock markets closed",
+   "impact": "low",
+   "why": "No trading, so no new market move in rates that day.",
+   "source": "SIFMA"
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Mon, Dec 28",
+   "event": "2-year and 5-year Treasury note sales (1 PM ET)",
+   "impact": "medium",
+   "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
+   "source": "Treasury auction calendar"
+  },
+  {
+   "date": "2026-12-29",
+   "label": "Tue, Dec 29",
+   "event": "7-year Treasury note sale (1 PM ET)",
+   "impact": "medium",
+   "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
+   "source": "Treasury auction calendar"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Wed, Dec 30",
+   "event": "Minutes of the Dec 8-9 Fed meeting (2 PM ET)",
+   "impact": "medium",
+   "why": "Shows how many officials favor more hikes, which can shift expectations for 2027.",
+   "source": "Federal Reserve calendar"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Thu, Dec 31",
+   "event": "Weekly jobless claims (8:30 AM ET)",
+   "impact": "low",
+   "why": "Shows whether layoffs are picking up. Fewer layoffs point to a stronger economy, which tends to hold rates up.",
+   "source": "U.S. Department of Labor schedule"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Thu, Dec 31",
+   "event": "New Year's Eve: early close for the bond market (2 PM ET)",
+   "impact": "low",
+   "why": "Thin holiday trading can make rate moves jumpier than usual.",
+   "source": "SIFMA"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Fri, Jan 1",
+   "event": "New Year's Day: bond and stock markets closed",
+   "impact": "low",
+   "why": "No trading, so no new market move in rates that day.",
+   "source": "SIFMA"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Tue, Jan 5",
+   "event": "December factory activity index, ISM (10 AM ET)",
+   "impact": "medium",
+   "prior": "55.4 (November)",
+   "why": "An early read on the economy and on prices factories pay. A strong report tends to push rates up.",
+   "source": "ISM; CME Elite Group"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "Tue, Jan 5",
+   "event": "November job openings report (10 AM ET)",
+   "impact": "low",
+   "prior": "7.74 million (October)",
+   "why": "Shows how many jobs employers are trying to fill, a sign of how tight hiring is.",
+   "source": "Bureau of Labor Statistics schedule"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Thu, Jan 7",
+   "event": "Weekly jobless claims (8:30 AM ET)",
+   "impact": "low",
+   "why": "Shows whether layoffs are picking up. Fewer layoffs point to a stronger economy, which tends to hold rates up.",
+   "source": "U.S. Department of Labor schedule"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Thu, Jan 7",
+   "event": "December services activity index, ISM (10 AM ET)",
+   "impact": "medium",
+   "why": "Covers most of the economy, including the prices service businesses pay. A strong report tends to push rates up.",
+   "source": "ISM"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Fri, Jan 8",
+   "event": "December jobs report (8:30 AM ET)",
+   "impact": "high",
+   "prior": "-6K jobs; unemployment 4.0% (November)",
+   "why": "Another weak report could pull rates down; a rebound could push them up.",
+   "source": "Bureau of Labor Statistics schedule"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Tue, Jan 12",
+   "event": "December existing home sales (10 AM ET)",
+   "impact": "low",
+   "prior": "3.49 million (November)",
+   "why": "A read on the housing market. It rarely moves rates much on its own.",
+   "source": "National Association of Realtors"
+  },
+  {
+   "date": "2027-01-13",
+   "label": "Wed, Jan 13",
+   "event": "December CPI inflation report (8:30 AM ET)",
+   "impact": "high",
+   "prior": "Headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y (November)",
+   "why": "Consumer inflation is the Fed's biggest worry right now, so this report can move rates sharply.",
+   "source": "Bureau of Labor Statistics schedule"
+  },
+  {
+   "date": "2027-01-14",
+   "label": "Thu, Jan 14",
+   "event": "December wholesale inflation (PPI) (8:30 AM ET)",
+   "impact": "medium",
+   "prior": "-0.1% m/m; core +0.4% m/m (November)",
+   "why": "Rising business costs can show up later in consumer prices.",
+   "source": "Bureau of Labor Statistics schedule"
+  },
+  {
+   "date": "2027-01-14",
+   "label": "Thu, Jan 14",
+   "event": "Weekly jobless claims (8:30 AM ET)",
+   "impact": "low",
+   "why": "Shows whether layoffs are picking up. Fewer layoffs point to a stronger economy, which tends to hold rates up.",
+   "source": "U.S. Department of Labor schedule"
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Fri, Jan 15",
+   "event": "December retail sales (8:30 AM ET)",
+   "impact": "medium",
+   "prior": "0.0% (November)",
+   "why": "Strong shopping can keep inflation from cooling, which tends to push rates up.",
+   "source": "Census Bureau schedule"
+  }
+ ]
+}
