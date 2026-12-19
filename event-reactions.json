@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-19",
+  "basis": "Reports released January 2022 to December 2026. Mortgage figure: change in the Optimal Blue 30-year conforming index (FRED OBMMIC30YF) from the day before the report to the day after. Treasury figure: same-day change in the 10-year yield (FRED DGS10). Size of move in either direction. Release dates from ALFRED and the Federal Reserve.",
+  "ordinary": {
+    "n": 1018,
+    "typical": 0.043,
+    "big": 0.088,
+    "ten": 0.04
+  },
+  "reports": {
+    "cpi": {
+      "n": 59,
+      "typical": 0.065,
+      "big": 0.124,
+      "ten": 0.05
+    },
+    "jobs": {
+      "n": 59,
+      "typical": 0.061,
+      "big": 0.128,
+      "ten": 0.07
+    },
+    "pce": {
+      "n": 59,
+      "typical": 0.044,
+      "big": 0.089,
+      "ten": 0.03
+    },
+    "fomc": {
+      "n": 40,
+      "typical": 0.062,
+      "big": 0.123,
+      "ten": 0.06
+    }
+  },
+  "rangeTest": {
+    "days": 2222,
+    "inside": 1518,
+    "from": "2018-01-17",
+    "to": "2026-12-17",
+    "method": "5-trading-day move; half-width = 70th percentile of the last 60 such moves known that day; both ends rounded to 0.05%",
+    "series": "OBMMIC30YF"
+  }
+}

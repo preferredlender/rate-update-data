@@ -436,7 +436,7 @@
       "flat": 35,
       "down": 25,
       "gradeOn": "2026-11-13",
-      "actual": 7.42,
+      "actual": 7.5,
       "result": "miss"
     },
     {
@@ -446,7 +446,7 @@
       "flat": 36,
       "down": 34,
       "gradeOn": "2026-11-18",
-      "actual": 7.48,
+      "actual": 7.46,
       "result": "hit"
     },
     {

@@ -12,7 +12,8 @@ This run is unattended. Do not ask questions. Follow these steps exactly.
 ## 2. Numbers (never type them yourself)
 1. Look up today's Mortgage News Daily 30-year fixed close (posted in the early afternoon Eastern time) and today's 10-year Treasury close (FRED DGS10, U.S. Treasury, or CNBC). Use them only if the source shows today's date.
 2. Run `python3 tools/weekly.py build --date <today> --close <MND close> --close-source "Mortgage News Daily, <Mon D>" --ten <10-yr close>`. Leave out `--close`/`--close-source` or `--ten` if today's value isn't posted yet; the week then ends at the latest close in the morning reports.
-3. Every number in `weekly-draft.json` (closes, start, end, change, high, low, Fed odds, Freddie Mac, Monday's outlook check) now comes from the archive. Do not edit any of them. If a number looks wrong, say so in the story and the commit message, and fix the daily archive only if a source proves it wrong.
+3. If today's Mortgage News Daily index is posted, also run `python3 tools/market_closes.py --date <today>` with today's 30-year fixed, jumbo, 7/6 ARM, 10-year close and UMBS coupon, price and change (leave out anything not confirmed for today; Monday's run fills blanks).
+4. Every number in `weekly-draft.json` (closes, start, end, change, high, low, Fed odds, Freddie Mac, Monday's outlook check) now comes from the archive. Do not edit any of them. If a number looks wrong, say so in the story and the commit message, and fix the daily archive only if a source proves it wrong.
 
 ## 3. Words
 Write these fields in `weekly-draft.json` using the week's daily reports first, plus fresh research (WebSearch, mode "extended" for this week's news; WebFetch for details). Paraphrase everything; no quotes from articles. Never rely on memory for a number. If two sources conflict, say so.
@@ -35,7 +36,7 @@ The weekly switch is `settings.weeklyPublishMode` ("auto" or "review"); if it is
 - Else if the weekly switch is "auto" and every check passed: run `python3 tools/weekly.py publish weekly-draft.json --by "Friday task"`.
 - Else if any check failed: set `status` to "held".
 - Else: leave `status` "pending" for Stuart's review.
-- Never modify `settings.json`, `rate-data.json`, `draft.json` or the daily archive (except a proven correction, see 2.3).
+- Never modify `settings.json`, `rate-data.json`, `draft.json` or the daily archive (except a proven correction, see 2.4).
 Commit with a short message (for example "Week in review 2026-11-13: published") and push to `main`.
 
 ## 6. Report

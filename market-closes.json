@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-18",
+  "note": "One entry per trading day: final readings for that day, recorded the next morning (Friday's by the Friday task when posted). Blank fields were not available and may be filled in later.",
+  "days": [
+    {
+      "date": "2026-12-18",
+      "thirty": 7.37,
+      "jumbo": 7.47,
+      "arm": 6.76,
+      "ten": 4.98,
+      "mbs": {
+        "coupon": 6.0,
+        "price": 99.39,
+        "change": 0.08
+      },
+      "note": "Mortgage bond price is a late-Friday reading, not a confirmed close."
+    }
+  ]
+}
