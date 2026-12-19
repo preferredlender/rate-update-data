@@ -81,6 +81,7 @@ These files hold monthly data and only change when a new month is published on F
 
 ## 4e. Closing numbers for the Daily Market Brief (every run, whatever the publish mode)
 Run `python3 tools/market_closes.py --date <prior trading day> --thirty <..> --jumbo <..> --arm <..> --ten <..> --coupon <..> --mbs-price <..> --mbs-change <..>`, leaving out anything you could not confirm for that exact date. Then look at the last 5 entries in `market-closes.json`: if one has blanks you can now confirm, run it again for that date (it only fills blanks). If it prints REFUSED, leave the file unchanged and name the reason in the commit message and the final report. If a mortgage bond price is a late reading, not a confirmed close, say so with `--note`. `event-reactions.json` is background research: never change it.
+Then run `python3 tools/forecast.py run`. It locks one forecast for the latest closing date and grades older ones. Never edit `forecasts.json` by hand. If it prints STOPPED, leave the file unchanged and put the message in the commit message and the final report. The `lean` in that file is Stuart's private trial: never mention it in the update, the talking points or any public text.
 
 ## 5. Publish or hold
 - If `settings.paused` is true: set `status` to "pending" and do not publish.

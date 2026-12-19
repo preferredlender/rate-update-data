@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-21",
+ "note": "Locked forecasts (tools/forecast.py). Never edit a forecast; add a correction instead.",
+ "forecasts": [
+  {
+   "basis": "2026-12-18",
+   "made": "2026-12-19",
+   "base": 7.37,
+   "lo": 7.25,
+   "hi": 7.5,
+   "target": "2026-12-28",
+   "lean": null,
+   "seal": "0ebaa6e62d400ef8"
+  }
+ ],
+ "grades": {
+  "2026-12-18": {}
+ },
+ "corrections": []
+}

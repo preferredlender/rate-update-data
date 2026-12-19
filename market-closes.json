@@ -4,6 +4,19 @@
   "note": "One entry per trading day: final readings for that day, recorded the next morning (Friday's by the Friday task when posted). Blank fields were not available and may be filled in later.",
   "days": [
     {
+      "date": "2026-12-17",
+      "thirty": 7.33,
+      "jumbo": 7.44,
+      "arm": 6.74,
+      "ten": 4.99,
+      "mbs": {
+        "coupon": 6.0,
+        "price": 99.31,
+        "change": -0.31
+      },
+      "note": "Jumbo and ARM worked out from Dec 18's published daily changes."
+    },
+    {
       "date": "2026-12-18",
       "thirty": 7.37,
       "jumbo": 7.47,
