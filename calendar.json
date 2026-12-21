@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
- "through": "2027-01-17",
+ "updated": "2026-12-21",
+ "through": "2027-01-20",
  "note": "Full calendar of rate-moving news for the Daily Market Brief. Checked by tools/calendar_check.py. forecast only where sources agree; where they differ slightly, a rounded figure marked About.",
  "events": [
   {
@@ -240,6 +240,14 @@
    "prior": "0.0% (November)",
    "why": "Strong shopping can keep inflation from cooling, which tends to push rates up.",
    "source": "Census Bureau schedule"
+  },
+  {
+   "date": "2027-01-18",
+   "label": "Mon, Jan 18",
+   "event": "Martin Luther King Jr. Day: bond and stock markets closed",
+   "impact": "low",
+   "why": "No trading, so no new market move in rates that day.",
+   "source": "SIFMA"
   }
  ]
 }

@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-21",
+      "headline": "Rates Edge Up to Two-Week High as Hike Bets Hold",
+      "direction": "up",
+      "rate": 7.37
+    },
+    {
       "date": "2026-12-18",
       "headline": "Rates Rise as Stocks Surge and Bonds Sell Off",
       "direction": "up",
@@ -120,24 +126,6 @@
       "headline": "Rates Fall to Two-Week Low as Stocks Tumble",
       "direction": "down",
       "rate": 7.33
-    },
-    {
-      "date": "2026-11-20",
-      "headline": "Rates Inch Lower as Stock Selloff Pulls Yields Down",
-      "direction": "flat",
-      "rate": 7.45
-    },
-    {
-      "date": "2026-11-19",
-      "headline": "Rates Edge Lower as Oil Slides; Fed Hike Still Set",
-      "direction": "flat",
-      "rate": 7.46
-    },
-    {
-      "date": "2026-11-18",
-      "headline": "Stock Slide Nudges Rates Lower as Fed Hike Talk Grows",
-      "direction": "flat",
-      "rate": 7.48
     }
   ]
 }

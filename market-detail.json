@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "normalGap": {
   "avg": 1.76,
   "low": 1.44,
@@ -667,7 +667,7 @@
   {
    "date": "2026-12",
    "rate": 7.2,
-   "ten": 4.96,
+   "ten": 4.97,
    "partial": true
   }
  ],
@@ -1931,7 +1931,7 @@
   },
   {
    "date": "2026-12-17",
-   "ten": null,
+   "ten": 4.99,
    "conf": 7.168,
    "jumbo": 7.157
   }
