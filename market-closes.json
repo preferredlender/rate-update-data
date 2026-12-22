@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "note": "One entry per trading day: final readings for that day, recorded the next morning (Friday's by the Friday task when posted). Blank fields were not available and may be filled in later.",
   "days": [
     {
@@ -28,6 +28,19 @@
         "change": 0.08
       },
       "note": "Mortgage bond price is a late-Friday reading, not a confirmed close."
+    },
+    {
+      "date": "2026-12-21",
+      "thirty": 7.4,
+      "jumbo": 7.5,
+      "arm": 6.84,
+      "ten": 5.02,
+      "mbs": {
+        "coupon": 6.0,
+        "price": 99.14,
+        "change": -0.24
+      },
+      "note": "Mortgage bond price from Mortgage News Daily's 3:54 PM ET recap."
     }
   ]
 }

@@ -1,19 +1,9 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-21",
- "through": "2027-01-20",
+ "updated": "2026-12-22",
+ "through": "2027-01-21",
  "note": "Full calendar of rate-moving news for the Daily Market Brief. Checked by tools/calendar_check.py. forecast only where sources agree; where they differ slightly, a rounded figure marked About.",
  "events": [
-  {
-   "date": "2026-12-22",
-   "label": "Tue, Dec 22",
-   "event": "December consumer confidence (10 AM ET)",
-   "impact": "low",
-   "forecast": "About 101.8",
-   "prior": "103.3 (November)",
-   "why": "Shows how households feel about jobs and prices; a big surprise could nudge bond yields.",
-   "source": "FHLBank New York (Bloomberg survey); Trading Economics"
-  },
   {
    "date": "2026-12-22",
    "label": "Tue, Dec 22",
@@ -248,6 +238,14 @@
    "impact": "low",
    "why": "No trading, so no new market move in rates that day.",
    "source": "SIFMA"
+  },
+  {
+   "date": "2027-01-21",
+   "label": "Thu, Jan 21",
+   "event": "Weekly jobless claims (8:30 AM ET)",
+   "impact": "low",
+   "why": "Shows whether layoffs are picking up. Fewer layoffs point to a stronger economy, which tends to hold rates up.",
+   "source": "U.S. Department of Labor schedule"
   }
  ]
 }
