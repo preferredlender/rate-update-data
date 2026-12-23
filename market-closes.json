@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "One entry per trading day: final readings for that day, recorded the next morning (Friday's by the Friday task when posted). Blank fields were not available and may be filled in later.",
   "days": [
     {
@@ -41,6 +41,13 @@
         "change": -0.24
       },
       "note": "Mortgage bond price from Mortgage News Daily's 3:54 PM ET recap."
+    },
+    {
+      "date": "2026-12-22",
+      "thirty": 7.41,
+      "jumbo": 7.5,
+      "arm": 6.83,
+      "ten": 5.01
     }
   ]
 }

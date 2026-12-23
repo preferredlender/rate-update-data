@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-23",
+      "headline": "Rates Hold Near Highs as Core Inflation Hits 3-Year High",
+      "direction": "flat",
+      "rate": 7.41
+    },
+    {
       "date": "2026-12-22",
       "headline": "Rates Hold Near Highs as 10-Year Yield Tops 5%",
       "direction": "flat",
