@@ -1,17 +1,9 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
- "through": "2027-01-22",
+ "updated": "2026-12-24",
+ "through": "2027-01-23",
  "note": "Full calendar of rate-moving news for the Daily Market Brief. Checked by tools/calendar_check.py. forecast only where sources agree; where they differ slightly, a rounded figure marked About.",
  "events": [
-  {
-   "date": "2026-12-23",
-   "label": "Wed, Dec 23",
-   "event": "5-year inflation-protected and 2-year floating-rate note sales, about $52 billion (1 PM ET)",
-   "impact": "low",
-   "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
-   "source": "U.S. Treasury tentative auction schedule"
-  },
   {
    "date": "2026-12-24",
    "label": "Thu, Dec 24",

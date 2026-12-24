@@ -2,6 +2,12 @@
   "keepDays": 30,
   "reports": [
     {
+      "date": "2026-12-24",
+      "headline": "Rates Hold Near Highs Heading Into Christmas",
+      "direction": "flat",
+      "rate": 7.42
+    },
+    {
       "date": "2026-12-23",
       "headline": "Rates Hold Near Highs as Core Inflation Hits 3-Year High",
       "direction": "flat",
@@ -132,12 +138,6 @@
       "headline": "Rates Hold Near Two-Week Low Despite Stock Rebound",
       "direction": "flat",
       "rate": 7.34
-    },
-    {
-      "date": "2026-11-23",
-      "headline": "Rates Fall to Two-Week Low as Stocks Tumble",
-      "direction": "down",
-      "rate": 7.33
     }
   ]
 }
