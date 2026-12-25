@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Locked forecasts (tools/forecast.py). Never edit a forecast; add a correction instead.",
  "forecasts": [
   {
@@ -56,6 +56,16 @@
     "call": "none"
    },
    "seal": "0b38683fa895def5"
+  },
+  {
+   "basis": "2026-12-24",
+   "made": "2026-12-25",
+   "base": 7.42,
+   "lo": 7.25,
+   "hi": 7.6,
+   "target": "2027-01-04",
+   "lean": null,
+   "seal": "8c9b047d8fa3cae4"
   }
  ],
  "grades": {
@@ -69,7 +79,8 @@
    }
   },
   "2026-12-22": {},
-  "2026-12-23": {}
+  "2026-12-23": {},
+  "2026-12-24": {}
  },
  "corrections": []
 }

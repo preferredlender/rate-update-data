@@ -1,23 +1,15 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
- "through": "2027-01-23",
+ "updated": "2026-12-25",
+ "through": "2027-01-24",
  "note": "Full calendar of rate-moving news for the Daily Market Brief. Checked by tools/calendar_check.py. forecast only where sources agree; where they differ slightly, a rounded figure marked About.",
  "events": [
-  {
-   "date": "2026-12-24",
-   "label": "Thu, Dec 24",
-   "event": "Christmas Eve: early close for the bond market (2 PM ET)",
-   "impact": "low",
-   "why": "Thin holiday trading can make rate moves jumpier than usual.",
-   "source": "SIFMA"
-  },
   {
    "date": "2026-12-25",
    "label": "Fri, Dec 25",
    "event": "Christmas Day: bond and stock markets closed",
    "impact": "low",
-   "why": "No trading, so no new market move in rates that day.",
+   "why": "No trading today, so no new market move in rates; today's numbers are from Thursday's session.",
    "source": "SIFMA"
   },
   {
@@ -144,7 +136,8 @@
    "impact": "high",
    "prior": "Headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y (November)",
    "why": "Consumer inflation is the Fed's biggest worry right now, so this report can move rates sharply.",
-   "source": "Bureau of Labor Statistics schedule"
+   "source": "Bureau of Labor Statistics schedule",
+   "nowcast": "0.0% m/m, 3.4% y/y; core 0.2% m/m, 2.9% y/y (Cleveland Fed model estimate, Dec 24)"
   },
   {
    "date": "2027-01-13",

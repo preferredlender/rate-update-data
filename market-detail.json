@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "normalGap": {
   "avg": 1.76,
   "low": 1.44,
@@ -1949,7 +1949,7 @@
   },
   {
    "date": "2026-12-22",
-   "ten": null,
+   "ten": 5.02,
    "conf": 7.194,
    "jumbo": null
   },
