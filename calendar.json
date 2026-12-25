@@ -15,18 +15,18 @@
   {
    "date": "2026-12-28",
    "label": "Mon, Dec 28",
-   "event": "2-year and 5-year Treasury note sales (1 PM ET)",
+   "event": "2-year and 5-year Treasury note sales, $69 billion and $70 billion (1 PM ET)",
    "impact": "medium",
    "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
-   "source": "Treasury auction calendar"
+   "source": "Treasury auction calendar; sizes via RTTNews and Newsquawk, Dec 23"
   },
   {
    "date": "2026-12-29",
    "label": "Tue, Dec 29",
-   "event": "7-year Treasury note sale (1 PM ET)",
+   "event": "7-year Treasury note sale, $44 billion (1 PM ET)",
    "impact": "medium",
    "why": "Weak demand for government debt can push up yields and the mortgage rates that follow them.",
-   "source": "Treasury auction calendar"
+   "source": "Treasury auction calendar; size via RTTNews and Newsquawk, Dec 23"
   },
   {
    "date": "2026-12-30",

@@ -2,6 +2,15 @@
   "keepWeeks": 13,
   "weeks": [
     {
+      "weekEnd": "2026-12-25",
+      "weekStart": "2026-12-21",
+      "weekLabel": "Week of Dec 21\u201325, 2026",
+      "headline": "Rates Creep Up to Three-Week High as Inflation Runs Hot",
+      "direction": "up",
+      "start": 7.37,
+      "end": 7.42
+    },
+    {
       "weekEnd": "2026-12-18",
       "weekStart": "2026-12-14",
       "weekLabel": "Week of Dec 14\u201318, 2026",
